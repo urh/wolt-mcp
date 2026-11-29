@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.json
+!pyproject.toml
+.env
+browser-state.json
